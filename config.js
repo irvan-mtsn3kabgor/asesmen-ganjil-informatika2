@@ -1,2 +1,2 @@
-window.AMM_API_URL = "https://script.google.com/macros/s/GANTI_DENGAN_ID_DEPLOYMENT_BARU/exec";
+window.AMM_API_URL = "https://script.google.com/macros/s/AKfycbwfefXOuskFNPZ1Vk9gWmi5GCJ8Sw6zy2hhiGea61BsWgVZsTpZuhvQGcaJH0F4POUkuw/exec";
 window.__LOGO_DATA__ = "logo-kemenag.png";
