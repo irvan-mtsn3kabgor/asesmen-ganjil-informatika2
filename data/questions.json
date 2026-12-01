@@ -1,0 +1,1037 @@
+{
+  "schemaVersion": 2,
+  "school": "MTs Negeri 3 Kabupaten Gorontalo",
+  "subject": "Informatika",
+  "topic": "Berpikir Komputasional, Sistem Komputer dan Aplikasi Digital",
+  "grade": "VII",
+  "academicYear": "2026/2027",
+  "sourceQuestions": 25,
+  "totalVariants": 50,
+  "questions": [
+    {
+      "id": "INF7-01-A",
+      "family": "INF7-01",
+      "sourceNo": 1,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Berpikir Komputasional",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Panitia OSIM MTs Negeri 3 Kabupaten Gorontalo memecah persiapan acara peringatan Hari Santri menjadi tugas-tugas kecil: sie acara, sie konsumsi, sie dokumentasi, dan sie perlengkapan. Langkah memecah masalah besar menjadi bagian-bagian kecil agar lebih mudah dikelola disebut ....",
+      "options": [
+        "Abstraksi",
+        "Dekomposisi",
+        "Pengenalan pola",
+        "Pengulangan"
+      ]
+    },
+    {
+      "id": "INF7-01-B",
+      "family": "INF7-01",
+      "sourceNo": 1,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Berpikir Komputasional",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Panitia lomba madrasah membagi persiapan menjadi tugas pendaftaran, penataan ruangan, dan penilaian. Pilar berpikir komputasional yang digunakan adalah ....",
+      "options": [
+        "Abstraksi",
+        "Algoritma",
+        "Dekomposisi",
+        "Pengenalan pola"
+      ]
+    },
+    {
+      "id": "INF7-02-A",
+      "family": "INF7-02",
+      "sourceNo": 2,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Berpikir Komputasional",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Saat membuat jadwal piket kelas VII-A, ketua kelas hanya mencatat nama siswa dan hari bertugas, serta mengabaikan warna tas, hobi, dan alamat rumah teman-temannya. Fokus pada informasi penting dan mengabaikan detail yang tidak relevan merupakan penerapan pilar ....",
+      "options": [
+        "Dekomposisi",
+        "Pengenalan pola",
+        "Abstraksi",
+        "Pencarian biner"
+      ]
+    },
+    {
+      "id": "INF7-02-B",
+      "family": "INF7-02",
+      "sourceNo": 2,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Berpikir Komputasional",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Untuk membuat daftar peminjaman buku, petugas hanya mencatat nama peminjam, judul buku, dan tanggal kembali. Warna baju peminjam tidak dicatat. Pilar yang diterapkan adalah ....",
+      "options": [
+        "Abstraksi",
+        "Dekomposisi",
+        "Algoritma",
+        "Pengenalan pola"
+      ]
+    },
+    {
+      "id": "INF7-03-A",
+      "family": "INF7-03",
+      "sourceNo": 3,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Berpikir Komputasional",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Setiap ruang kelas di madrasah diberi kode: 7A , 7B , 8A , 8B , 9A , dan 9B . Kemampuan mengamati kesamaan aturan penamaan ruang tersebut agar dapat menebak kode kelas berikutnya merupakan contoh dari ....",
+      "options": [
+        "Pengenalan pola",
+        "Dekomposisi",
+        "Enkripsi",
+        "Debugging"
+      ]
+    },
+    {
+      "id": "INF7-03-B",
+      "family": "INF7-03",
+      "sourceNo": 3,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Berpikir Komputasional",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Kode lemari kelas adalah A01, A02, A03, dan A04. Siswa mengamati keteraturan kode tersebut untuk memperkirakan kode berikutnya. Kegiatan ini merupakan contoh ....",
+      "options": [
+        "Debugging",
+        "Dekomposisi",
+        "Enkripsi",
+        "Pengenalan pola"
+      ]
+    },
+    {
+      "id": "INF7-04-A",
+      "family": "INF7-04",
+      "sourceNo": 4,
+      "variant": 1,
+      "level": 3,
+      "type": "matching",
+      "subtopic": "Berpikir Komputasional",
+      "difficulty": 1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 90,
+      "prompt": "Jodohkan pilar berpikir komputasional pada Lajur A dengan penjelasannya pada Lajur B!",
+      "left": [
+        "Abstraksi",
+        "Pengenalan Pola",
+        "Algoritma"
+      ],
+      "right": [
+        "Menyaring informasi penting dan mengabaikan detail tidak relevan",
+        "Menemukan kesamaan ciri atau keteraturan dari beberapa masalah",
+        "Menyusun langkah-langkah solusi secara urut"
+      ]
+    },
+    {
+      "id": "INF7-04-B",
+      "family": "INF7-04",
+      "sourceNo": 4,
+      "variant": 2,
+      "level": 3,
+      "type": "matching",
+      "subtopic": "Berpikir Komputasional",
+      "difficulty": 1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 90,
+      "prompt": "Pasangkan pilar berpikir komputasional dengan contoh penerapannya.",
+      "left": [
+        "Dekomposisi",
+        "Abstraksi",
+        "Algoritma"
+      ],
+      "right": [
+        "Membagi tugas besar menjadi tugas kecil",
+        "Memilih informasi yang diperlukan",
+        "Menyusun langkah penyelesaian secara urut"
+      ]
+    },
+    {
+      "id": "INF7-05-A",
+      "family": "INF7-05",
+      "sourceNo": 5,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Berpikir Komputasional",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Dalam konsep berpikir komputasional, terdapat empat pilar utama. Salah satunya adalah algoritma. Manakah di bawah ini yang merupakan pengertian dari algoritma?",
+      "options": [
+        "Proses memecah masalah kompleks menjadi bagian-bagian yang lebih kecil dan sederhana.",
+        "Mencari kesamaan atau karakteristik tertentu di dalam sebuah masalah.",
+        "Urutan langkah-langkah yang logis, terurut, dan sistematis untuk menyelesaikan suatu masalah.",
+        "Proses membuang informasi yang tidak relevan dan fokus pada informasi yang penting saja."
+      ]
+    },
+    {
+      "id": "INF7-05-B",
+      "family": "INF7-05",
+      "sourceNo": 5,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Berpikir Komputasional",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Siswa menuliskan langkah yang terurut untuk menyalakan komputer, membuka aplikasi, mengetik, dan menyimpan dokumen. Langkah terurut tersebut merupakan contoh ....",
+      "options": [
+        "Abstraksi",
+        "Algoritma",
+        "Pengenalan pola",
+        "Dekomposisi"
+      ]
+    },
+    {
+      "id": "INF7-06-A",
+      "family": "INF7-06",
+      "sourceNo": 6,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Kelompok perangkat keras komputer berikut yang seluruhnya termasuk perangkat masukan ( input device ) adalah ....",
+      "options": [
+        "Keyboard, mouse, dan scanner",
+        "Monitor, printer, dan speaker",
+        "CPU, RAM, dan motherboard",
+        "Proyektor, mikrofon, dan flashdisk"
+      ]
+    },
+    {
+      "id": "INF7-06-B",
+      "family": "INF7-06",
+      "sourceNo": 6,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Manakah kelompok yang seluruh anggotanya merupakan perangkat masukan (input)?",
+      "options": [
+        "Monitor, speaker, printer",
+        "Keyboard, webcam, mikrofon",
+        "CPU, RAM, motherboard",
+        "SSD, HDD, flashdisk"
+      ]
+    },
+    {
+      "id": "INF7-07-A",
+      "family": "INF7-07",
+      "sourceNo": 7,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Perangkat keras yang berfungsi menampilkan atau mengeluarkan hasil pengolahan data kepada pengguna disebut perangkat keluaran ( output device ). Contoh perangkat keluaran adalah ....",
+      "options": [
+        "Webcam, mikrofon, dan joystick",
+        "Monitor, printer, dan speaker",
+        "Flashdisk, SSD, dan kartu SD",
+        "Prosesor, RAM, dan kartu jaringan"
+      ]
+    },
+    {
+      "id": "INF7-07-B",
+      "family": "INF7-07",
+      "sourceNo": 7,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Manakah kelompok yang seluruh anggotanya berfungsi mengeluarkan hasil pengolahan data?",
+      "options": [
+        "Mouse, scanner, keyboard",
+        "SSD, flashdisk, kartu SD",
+        "Proyektor, printer, headphone",
+        "CPU, RAM, motherboard"
+      ]
+    },
+    {
+      "id": "INF7-08-A",
+      "family": "INF7-08",
+      "sourceNo": 8,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Komponen perangkat keras yang sering disebut sebagai \"otak komputer\" karena bertugas mengeksekusi perintah dan mengolah seluruh data adalah ....",
+      "options": [
+        "Harddisk",
+        "CPU (Prosesor)",
+        "Power Supply",
+        "Scanner"
+      ]
+    },
+    {
+      "id": "INF7-08-B",
+      "family": "INF7-08",
+      "sourceNo": 8,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Komponen yang menjalankan instruksi program dan melakukan operasi hitung pada komputer adalah ....",
+      "options": [
+        "RAM",
+        "SSD",
+        "Power supply",
+        "CPU (prosesor)"
+      ]
+    },
+    {
+      "id": "INF7-09-A",
+      "family": "INF7-09",
+      "sourceNo": 9,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Sistem komputer agar dapat berfungsi dengan baik memerlukan tiga komponen utama: hardware , software , dan brainware . Yang dimaksud dengan brainware adalah ....",
+      "options": [
+        "Perangkat keras yang dapat disentuh secara fisik",
+        "Program aplikasi yang terpasang di dalam komputer",
+        "Manusia yang mengoperasikan, merancang, atau mengelola sistem komputer",
+        "Kabel jaringan yang menghubungkan komputer ke internet"
+      ]
+    },
+    {
+      "id": "INF7-09-B",
+      "family": "INF7-09",
+      "sourceNo": 9,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Guru dan siswa yang menggunakan komputer di laboratorium merupakan bagian dari sistem komputer yang disebut ....",
+      "options": [
+        "Brainware",
+        "Hardware",
+        "Software",
+        "Firmware"
+      ]
+    },
+    {
+      "id": "INF7-10-A",
+      "family": "INF7-10",
+      "sourceNo": 10,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Papan sirkuit utama di dalam casing komputer yang menjadi tempat terpasangnya prosesor, RAM, kartu grafis, serta penghubung antarperangkat keras adalah ....",
+      "options": [
+        "Motherboard",
+        "Modem",
+        "UPS",
+        "Proyektor"
+      ]
+    },
+    {
+      "id": "INF7-10-B",
+      "family": "INF7-10",
+      "sourceNo": 10,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "RAM dan prosesor terpasang pada papan utama yang menghubungkan berbagai komponen komputer. Papan tersebut disebut ....",
+      "options": [
+        "Sound card",
+        "Motherboard",
+        "Power supply",
+        "Harddisk"
+      ]
+    },
+    {
+      "id": "INF7-11-A",
+      "family": "INF7-11",
+      "sourceNo": 11,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Siti ingin memindahkan berkas tugas presentasi Informatika dari komputer rumah ke komputer laboratorium madrasah tanpa menggunakan jaringan internet. Media penyimpanan sekunder portabel yang paling praktis digunakan adalah ....",
+      "options": [
+        "RAM",
+        "Flashdisk",
+        "Keyboard",
+        "Speaker"
+      ]
+    },
+    {
+      "id": "INF7-11-B",
+      "family": "INF7-11",
+      "sourceNo": 11,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Rina ingin membawa file tugas dari laboratorium ke rumah tanpa internet. Perangkat penyimpanan portabel yang dapat dihubungkan melalui USB adalah ....",
+      "options": [
+        "RAM",
+        "Monitor",
+        "Flashdisk",
+        "Prosesor"
+      ]
+    },
+    {
+      "id": "INF7-12-A",
+      "family": "INF7-12",
+      "sourceNo": 12,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Perangkat lunak yang bertugas mengelola seluruh sumber daya perangkat keras komputer serta menyediakan layanan dasar bagi program aplikasi disebut Sistem Operasi. Berikut ini yang termasuk Sistem Operasi adalah ....",
+      "options": [
+        "Microsoft Excel dan CorelDRAW",
+        "Windows 11, Linux Ubuntu, dan Android",
+        "Google Chrome dan Mozilla Firefox",
+        "WhatsApp dan Canva"
+      ]
+    },
+    {
+      "id": "INF7-12-B",
+      "family": "INF7-12",
+      "sourceNo": 12,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Manakah kelompok yang semuanya merupakan sistem operasi?",
+      "options": [
+        "Chrome, Firefox, Edge",
+        "Word, Excel, PowerPoint",
+        "Canva, CapCut, Photoshop",
+        "Windows, Ubuntu, iOS"
+      ]
+    },
+    {
+      "id": "INF7-13-A",
+      "family": "INF7-13",
+      "sourceNo": 13,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Komponen perangkat keras di dalam casing komputer desktop yang berfungsi mengubah arus listrik PLN (AC) menjadi arus searah (DC) dan menyalurkannya ke seluruh komponen komputer adalah ....",
+      "options": [
+        "Power Supply Unit (PSU)",
+        "Optical Drive",
+        "Sound Card",
+        "Touchpad"
+      ]
+    },
+    {
+      "id": "INF7-13-B",
+      "family": "INF7-13",
+      "sourceNo": 13,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Pada komputer desktop, komponen yang mengubah listrik AC menjadi DC untuk memasok daya ke komponen lainnya disebut ....",
+      "options": [
+        "Power Supply Unit (PSU)",
+        "Motherboard",
+        "RAM",
+        "Kartu grafis"
+      ]
+    },
+    {
+      "id": "INF7-14-A",
+      "family": "INF7-14",
+      "sourceNo": 14,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Pernyataan yang paling tepat mengenai perangkat lunak ( software ) komputer adalah ....",
+      "options": [
+        "Komponen fisik komputer yang dapat dipegang secara langsung",
+        "Kumpulan program, instruksi, dan data digital yang mengatur kerja perangkat keras",
+        "Pengguna yang mengendalikan komputer di laboratorium",
+        "Perangkat pendingin agar prosesor tidak cepat panas"
+      ]
+    },
+    {
+      "id": "INF7-14-B",
+      "family": "INF7-14",
+      "sourceNo": 14,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Manakah pernyataan yang menjelaskan software dengan tepat?",
+      "options": [
+        "Komponen fisik untuk menyimpan data",
+        "Program dan instruksi digital yang dijalankan komputer",
+        "Orang yang mengoperasikan komputer",
+        "Perangkat yang mengalirkan listrik"
+      ]
+    },
+    {
+      "id": "INF7-15-A",
+      "family": "INF7-15",
+      "sourceNo": 15,
+      "variant": 1,
+      "level": 3,
+      "type": "matching",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 90,
+      "prompt": "Jodohkan perangkat keras pada Lajur A dengan kelompok fungsinya pada Lajur B!",
+      "left": [
+        "Mouse",
+        "Monitor",
+        "SSD"
+      ],
+      "right": [
+        "Perangkat Masukan (Input)",
+        "Perangkat Keluaran (Output)",
+        "Perangkat Penyimpanan (Storage)"
+      ]
+    },
+    {
+      "id": "INF7-15-B",
+      "family": "INF7-15",
+      "sourceNo": 15,
+      "variant": 2,
+      "level": 3,
+      "type": "matching",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 90,
+      "prompt": "Pasangkan perangkat keras dengan kelompok fungsinya.",
+      "left": [
+        "Keyboard",
+        "Speaker",
+        "Flashdisk"
+      ],
+      "right": [
+        "Perangkat masukan (input)",
+        "Perangkat keluaran (output)",
+        "Perangkat penyimpanan (storage)"
+      ]
+    },
+    {
+      "id": "INF7-16-A",
+      "family": "INF7-16",
+      "sourceNo": 16,
+      "variant": 1,
+      "level": 3,
+      "type": "matching",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 90,
+      "prompt": "Jodohkan contoh perangkat lunak pada Lajur A dengan kategorinya pada Lajur B!",
+      "left": [
+        "Windows 11",
+        "Microsoft Word",
+        "Google Chrome"
+      ],
+      "right": [
+        "Sistem Operasi",
+        "Aplikasi Pengolah Kata",
+        "Aplikasi Peramban Web (Browser)"
+      ]
+    },
+    {
+      "id": "INF7-16-B",
+      "family": "INF7-16",
+      "sourceNo": 16,
+      "variant": 2,
+      "level": 3,
+      "type": "matching",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 90,
+      "prompt": "Pasangkan perangkat lunak dengan kategorinya.",
+      "left": [
+        "Ubuntu",
+        "LibreOffice Writer",
+        "Mozilla Firefox"
+      ],
+      "right": [
+        "Sistem operasi",
+        "Aplikasi pengolah kata",
+        "Peramban web (browser)"
+      ]
+    },
+    {
+      "id": "INF7-17-A",
+      "family": "INF7-17",
+      "sourceNo": 17,
+      "variant": 1,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 60,
+      "prompt": "Komputer modern di laboratorium madrasah kini banyak beralih dari HDD ( Hard Disk Drive ) ke SSD ( Solid State Drive ). Alasan utama SSD membaca data dan menyalakan sistem operasi jauh lebih cepat dibandingkan HDD adalah ....",
+      "options": [
+        "SSD menggunakan piringan magnetis yang berputar lebih besar",
+        "SSD menggunakan chip memori flash elektronik tanpa komponen mekanis bergerak",
+        "SSD tidak memerlukan motherboard untuk terhubung",
+        "SSD hanya dapat menyimpan berkas berbentuk teks saja"
+      ]
+    },
+    {
+      "id": "INF7-17-B",
+      "family": "INF7-17",
+      "sourceNo": 17,
+      "variant": 2,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 60,
+      "prompt": "HDD membaca data menggunakan piringan magnetis yang berputar. Mengapa SSD umumnya dapat mengakses data lebih cepat?",
+      "options": [
+        "SSD memiliki piringan lebih besar",
+        "SSD hanya menyimpan file kecil",
+        "SSD menggunakan memori flash tanpa bagian mekanis bergerak",
+        "SSD tidak membutuhkan sambungan ke komputer"
+      ]
+    },
+    {
+      "id": "INF7-18-A",
+      "family": "INF7-18",
+      "sourceNo": 18,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Laboratorium komputer madrasah memasang sistem operasi Linux dan aplikasi perkantoran LibreOffice yang berlisensi Open Source . Ciri utama perangkat lunak Open Source adalah ....",
+      "options": [
+        "Wajib membeli lisensi berbayar mahal untuk setiap komputer",
+        "Kode sumbernya terbuka dan boleh digunakan, dipelajari, serta dimodifikasi sesuai ketentuan lisensinya.",
+        "Hanya dapat dijalankan pada komputer tanpa monitor",
+        "Tidak dapat menyimpan dokumen dalam format teks"
+      ]
+    },
+    {
+      "id": "INF7-18-B",
+      "family": "INF7-18",
+      "sourceNo": 18,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Sekolah memakai LibreOffice sebagai perangkat lunak open source. Apa yang diperbolehkan oleh lisensi open source?",
+      "options": [
+        "Hanya menjalankan program tanpa melihat kode",
+        "Menggunakan program hanya jika membeli lisensi mahal",
+        "Mengubah kode tanpa mematuhi ketentuan lisensi apa pun",
+        "Mempelajari dan memodifikasi kode sumber sesuai lisensinya"
+      ]
+    },
+    {
+      "id": "INF7-19-A",
+      "family": "INF7-19",
+      "sourceNo": 19,
+      "variant": 1,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 60,
+      "prompt": "Dalam konversi satuan biner, 1 GiB = 1.024 MiB. Jika kartu memori memiliki kapasitas 2 GiB, kapasitas tersebut setara dengan ....",
+      "options": [
+        "1.024 MiB",
+        "2.000 MiB",
+        "2.048 MiB",
+        "4.096 MiB"
+      ]
+    },
+    {
+      "id": "INF7-19-B",
+      "family": "INF7-19",
+      "sourceNo": 19,
+      "variant": 2,
+      "level": 3,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 60,
+      "prompt": "Dalam konversi satuan biner, 1 GiB = 1.024 MiB. Kapasitas 3 GiB setara dengan ....",
+      "options": [
+        "3.072 MiB",
+        "3.000 MiB",
+        "2.048 MiB",
+        "4.096 MiB"
+      ]
+    },
+    {
+      "id": "INF7-20-A",
+      "family": "INF7-20",
+      "sourceNo": 20,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Aplikasi Digital",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Di sekolah, Andi sering mendapatkan tugas untuk mengetik laporan praktikum dan membuat surat izin. Manakah di antara aplikasi berikut yang paling tepat digunakan Andi untuk menyelesaikan tugas tersebut?",
+      "options": [
+        "Microsoft Word",
+        "Microsoft Excel",
+        "Google Chrome",
+        "Adobe Photoshop"
+      ]
+    },
+    {
+      "id": "INF7-20-B",
+      "family": "INF7-20",
+      "sourceNo": 20,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Aplikasi Digital",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Nadia harus membuat surat undangan dan laporan tertulis. Aplikasi yang paling tepat adalah ....",
+      "options": [
+        "Microsoft Excel",
+        "Microsoft Word",
+        "Adobe Photoshop",
+        "Google Chrome"
+      ]
+    },
+    {
+      "id": "INF7-21-A",
+      "family": "INF7-21",
+      "sourceNo": 21,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Seorang siswa ingin mempresentasikan hasil karya desain poster digitalnya di depan kelas agar dapat dilihat oleh seluruh audiens dengan ukuran tampilan yang sangat besar pada layar putih atau dinding. Perangkat output manakah yang paling sesuai untuk kebutuhan tersebut?",
+      "options": [
+        "Plotter",
+        "Proyektor LCD",
+        "Scanner",
+        "Monitor"
+      ]
+    },
+    {
+      "id": "INF7-21-B",
+      "family": "INF7-21",
+      "sourceNo": 21,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Guru ingin menampilkan slide pada dinding agar dapat dilihat oleh seluruh siswa. Perangkat yang paling tepat digunakan adalah ....",
+      "options": [
+        "Printer",
+        "Scanner",
+        "Proyektor LCD",
+        "Keyboard"
+      ]
+    },
+    {
+      "id": "INF7-22-A",
+      "family": "INF7-22",
+      "sourceNo": 22,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Perangkat lunak yang berfungsi untuk mengelola sumber daya perangkat keras (hardware) serta menyediakan antarmuka agar pengguna dapat berinteraksi dengan komputer disebut...",
+      "options": [
+        "Perangkat lunak aplikasi",
+        "Sistem Operasi",
+        "Perangkat keras",
+        "Bahasa pemrograman"
+      ]
+    },
+    {
+      "id": "INF7-22-B",
+      "family": "INF7-22",
+      "sourceNo": 22,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Perangkat lunak yang mengatur penggunaan memori, perangkat keras, dan menjalankan aplikasi disebut ....",
+      "options": [
+        "Aplikasi pengolah kata",
+        "Peramban web",
+        "Aplikasi desain",
+        "Sistem operasi"
+      ]
+    },
+    {
+      "id": "INF7-23-A",
+      "family": "INF7-23",
+      "sourceNo": 23,
+      "variant": 1,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Aplikasi Digital",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Dalam kegiatan pembelajaran Informatika, siswa sering menggunakan aplikasi Canva untuk membuat tugas sekolah. Fungsi utama dari aplikasi tersebut adalah untuk...",
+      "options": [
+        "Mengolah data angka dan statistik yang kompleks",
+        "Membuat desain grafis dan konten visual secara praktis",
+        "Menyusun kode program atau aplikasi mobile",
+        "Mengatur jalannya perangkat keras pada komputer"
+      ]
+    },
+    {
+      "id": "INF7-23-B",
+      "family": "INF7-23",
+      "sourceNo": 23,
+      "variant": 2,
+      "level": 2,
+      "type": "mcq",
+      "subtopic": "Aplikasi Digital",
+      "difficulty": 0,
+      "active": true,
+      "version": 1,
+      "timeOverride": 50,
+      "prompt": "Siswa diminta membuat poster digital kegiatan madrasah menggunakan templat desain. Aplikasi yang sesuai adalah ....",
+      "options": [
+        "Canva",
+        "Microsoft Excel",
+        "Windows",
+        "CapCut"
+      ]
+    },
+    {
+      "id": "INF7-24-A",
+      "family": "INF7-24",
+      "sourceNo": 24,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Aplikasi Digital",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Di era digital saat ini, banyak tersedia aplikasi yang membantu kita mengolah konten secara kreatif. Salah satu aplikasi yang sangat populer digunakan pada perangkat ponsel pintar adalah CapCut . Fungsi utama dari aplikasi tersebut adalah untuk...",
+      "options": [
+        "Mengolah data angka dan grafik keuangan",
+        "Mengedit video dengan berbagai fitur seperti efek dan transisi",
+        "Membuat dokumen teks dan laporan tertulis formal",
+        "Mengelola basis data server dalam skala besar"
+      ]
+    },
+    {
+      "id": "INF7-24-B",
+      "family": "INF7-24",
+      "sourceNo": 24,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Aplikasi Digital",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Siswa ingin memotong klip, menambahkan musik, dan memberi transisi pada video tugas. Aplikasi yang sesuai adalah ....",
+      "options": [
+        "Microsoft Word",
+        "CapCut",
+        "Microsoft Excel",
+        "Google Chrome"
+      ]
+    },
+    {
+      "id": "INF7-25-A",
+      "family": "INF7-25",
+      "sourceNo": 25,
+      "variant": 1,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Perangkat ponsel cerdas (smartphone) memerlukan sistem operasi agar dapat menjalankan aplikasi dan mengelola perangkat keras. Manakah dari pasangan berikut yang menunjukkan sistem operasi yang tepat untuk perangkat iPhone?",
+      "options": [
+        "Android",
+        "iOS",
+        "Windows Mobile",
+        "Linux"
+      ]
+    },
+    {
+      "id": "INF7-25-B",
+      "family": "INF7-25",
+      "sourceNo": 25,
+      "variant": 2,
+      "level": 1,
+      "type": "mcq",
+      "subtopic": "Sistem Komputer",
+      "difficulty": -1,
+      "active": true,
+      "version": 1,
+      "timeOverride": 40,
+      "prompt": "Sebuah ponsel iPhone menjalankan aplikasi melalui sistem operasi dari Apple. Nama sistem operasi tersebut adalah ....",
+      "options": [
+        "Android",
+        "Ubuntu",
+        "iOS",
+        "Windows Mobile"
+      ]
+    }
+  ],
+  "examId": "INF-VII-ASAS-2627"
+}
